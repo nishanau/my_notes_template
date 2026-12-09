@@ -1,0 +1,24 @@
+# Obsidian local state (machine-specific, not knowledge)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# Obsidian trash - deleted content must not be retained in git
+.trash/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Never commit secrets - defence in depth
+*.pem
+*.key
+*.pfx
+.env
+
+# Inbox: local working files, never synced. The .gitkeep keeps the folder on a fresh clone.
+# _inbox/* rather than _inbox/, since git cannot re-include a file inside an ignored folder.
+_inbox/*
+!_inbox/.gitkeep
